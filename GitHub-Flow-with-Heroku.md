@@ -11,7 +11,7 @@ Heroku の自動 deploy (+ Release Phase) と Review apps 機能を連携させ�
 7. 問題なければレビュアーが OK 連絡
 8. 開発担当が master にマージ
   -> 自動 deploy 機能で、master から Heroku アプリが自動 deploy ＆自動 migrate
-9. GitHub 上のブランチを削除し、issue をクローズ
+9. GitHub 上の issue 用のブランチを削除し、issue をクローズ
 ```
 
 [事例]
