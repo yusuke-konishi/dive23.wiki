@@ -14,6 +14,10 @@ Heroku の自動 deploy (+ Release Phase) と Review apps 機能を連携させ�
 9. GitHub 上の issue 用のブランチを削除し、issue をクローズ
 ```
 
+[Heroku 公式]
+
+[Herokuとチーム開発のおいしいレシピ～HerokuとGitHubを連携してCI/CDを実現する](https://codezine.jp/article/detail/10233)
+
 [事例]
 
 [なぜ AWS をやめて Heroku を選んだのか](http://www.sakagami3.com/entry/2016/07/24/185337)
